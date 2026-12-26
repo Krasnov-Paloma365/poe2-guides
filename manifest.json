@@ -1,0 +1,8 @@
+{
+  "name": "PoE 2: Гайды 1.0",
+  "short_name": "PoE 2 Гайды",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090b0f",
+  "theme_color": "#090b0f"
+}
